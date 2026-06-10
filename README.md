@@ -1,6 +1,6 @@
 # Supply Chain Data Analysis Pipeline
 
-![Supply Chain Project](gettyimages-2165251321-612x612.jpg)
+![Supply Chain Project]
 
 ## 📌 Overview
 This repository contains a complete data pipeline and visualization project for supply chain analytics. It includes scripts to clean raw supply chain data, ingest it into a PostgreSQL database, and analyze it using Power BI.
